@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-11-29T09:39:39.000Z",
+  "checkedAt": "2026-11-30T10:49:23.894Z",
   "notice": "HTTP成功不代表优惠有效。哈希变化可能来自页面动态内容，需人工复核，不自动刷新核验时间。",
   "results": [
     {
       "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202608/t20260831_458059.html",
       "ok": true,
       "status": 200,
-      "elapsedMs": 818,
+      "elapsedMs": 828,
       "sha256": "b98d41074493ba9223db61e839c7caade7c7bb1c4e0f50a9c4bb7fb810e3b489",
       "changed": false,
       "meaning": "reachability_only"
@@ -15,7 +15,7 @@
       "url": "https://m.unionpayintl.com/cardholderServ/serviceCenter/wap/merchant/12402428110279?type=1",
       "ok": true,
       "status": 200,
-      "elapsedMs": 924,
+      "elapsedMs": 557,
       "sha256": "77ab97b951f262bc6523a5183f408e449dbfc3b953856c4a083fb68d25ecbbc6",
       "changed": false,
       "meaning": "reachability_only"
@@ -24,7 +24,7 @@
       "url": "https://www.mcdonalds.com.cn/coupon/",
       "ok": true,
       "status": 200,
-      "elapsedMs": 1088,
+      "elapsedMs": 2818,
       "sha256": "93bbdfbba5bb71216762734af66adccabf6fda597ac535f779ae10a5d1b69f97",
       "changed": false,
       "meaning": "reachability_only"
@@ -33,7 +33,7 @@
       "url": "https://aistudio.google.com/docs/pricing",
       "ok": true,
       "status": 200,
-      "elapsedMs": 323,
+      "elapsedMs": 414,
       "sha256": "25c38f04bee177640f35fa4dc8b88bdd5c140574bd500fd91110d18b476160db",
       "changed": false,
       "meaning": "reachability_only"
@@ -42,7 +42,7 @@
       "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
       "ok": true,
       "status": 200,
-      "elapsedMs": 91,
+      "elapsedMs": 57,
       "sha256": "758c444ef3bc17eb0cdce38f0787230569d83104e5a13874875f4f77254096d2",
       "changed": false,
       "meaning": "reachability_only"
@@ -51,8 +51,8 @@
       "url": "https://huggingface.co/docs/hub/spaces-overview",
       "ok": true,
       "status": 200,
-      "elapsedMs": 148,
-      "sha256": "d3c24275d86dfc5c6a46cba8d09fb6334bcf4fa191bb49807a1b3a7f6dd59317",
+      "elapsedMs": 130,
+      "sha256": "2e66adf3d054abb35ada7ef30b278767610b33fe9d131aabf3912f5c5d8b32b7",
       "changed": true,
       "meaning": "reachability_only"
     },
@@ -60,8 +60,8 @@
       "url": "https://huggingface.co/docs/hub/spaces-zerogpu",
       "ok": true,
       "status": 200,
-      "elapsedMs": 117,
-      "sha256": "5f0ca62746ffb5be389591cf77ee526794c613aede45ba26ed81e9d1c8354ea3",
+      "elapsedMs": 114,
+      "sha256": "9c89e757fab4f662b49166987868fe91e74bb8e3c71d1f6f964f4e38584b18bd",
       "changed": true,
       "meaning": "reachability_only"
     },
@@ -69,8 +69,8 @@
       "url": "https://store.epicgames.com/free-games",
       "ok": false,
       "status": 403,
-      "elapsedMs": 134,
-      "sha256": "11cd68a4285ca6e1b3c5e770e2f0db6cea3fa53821f7d8df34826a67f26b6774",
+      "elapsedMs": 56,
+      "sha256": "23025f69ae95540e0ab089e7158a08a60a7e26290a14543d01c5a20234b76210",
       "changed": true,
       "meaning": "reachability_only"
     },
@@ -78,8 +78,8 @@
       "url": "https://education.github.com/pack",
       "ok": true,
       "status": 200,
-      "elapsedMs": 2377,
-      "sha256": "678262fc11c822afe60eb57ba2333ce616897745d416fc4182dc8982daa8388d",
+      "elapsedMs": 2485,
+      "sha256": "37ed21f11311d99512ba93da65b5f9b3ed5d85309aa323764a4e4e010df8d286",
       "changed": true,
       "meaning": "reachability_only"
     },
@@ -87,7 +87,7 @@
       "url": "https://supabase.com/pricing",
       "ok": true,
       "status": 200,
-      "elapsedMs": 208,
+      "elapsedMs": 181,
       "sha256": "5dfda23a0494cd0046aa0ec3cceeaf9906a2286676d8ead1629b05518c6bdbb9",
       "changed": false,
       "meaning": "reachability_only"
@@ -96,8 +96,8 @@
       "url": "https://pro.m.jd.com/mall/active/VAjs3vpayA513UwxL5XC4eGBXqY/index.html",
       "ok": true,
       "status": 200,
-      "elapsedMs": 940,
-      "sha256": "0e60b058d4e2179d8681a19453a9bff968eea30ebe7f6c37a09383cd2cac6d56",
+      "elapsedMs": 979,
+      "sha256": "0a9565c27d5b9edce6526d671bcbe6fc6723c44df4267b29df7ed968455b2cca",
       "changed": true,
       "meaning": "reachability_only"
     }
