@@ -1,60 +1,44 @@
 # 省羊毛 · ShengYangMao
 
-[访问 Sites 网站](https://shengyangmao.tarokiki.chatgpt.site)（当前仅站点所有者可访问）。公开源码与社区反馈：[GitHub](https://github.com/FlashPoint007/shengyangmao)。
+一个能追到官方原文的优惠与免费资源目录。可以按地区、门槛和到期时间寻找活动，收藏感兴趣的项目，或将截止日导出为 `.ics` 日历。
 
-每一份优惠，都有据可查。一个独立、开源的优惠与免费资源信息站，覆盖银行支付、生活消费、电商、AI 免费额度、游戏限免与数字工具。
+[活动数据](data/catalog.json) · [信源目录](data/sources.json) · [投稿或反馈失效](https://github.com/clickyotter/shengyangmao/issues) · [MIT](LICENSE)
 
-## 功能
+当前托管实例需要登录授权。公开仓库提供源码和数据，可按下方步骤在本地浏览。
 
-- 分类、全文关键词搜索、免费资源 / 地区过滤、核验与截止排序。
-- 活动详情保留官方来源、资格、消费门槛、时间、操作步骤与限制。
-- 本机收藏、参与标记、信源关注；无注册、无第三方分析脚本。
-- 截止日历与 `.ics` 导出、链接分享、GitHub 投稿与失效反馈。
-- 40 个分级信源，明确区分已人工收录与待接入。
-- `/api/catalog` 开放结构化数据，`/api/source-health` 读取公开仓库的巡检记录。
+## 如何判断一条信息能不能用
 
-## 当前数据范围
+1. 在详情页查看适用地区、资格、消费门槛和截止日期，再打开官方原文。
+2. 区分「已核对规则」和「只确认官方入口」。未复核超过 7 天会显示待复核，过期状态由截止时间决定。
+3. 到官方渠道确认个人资格与剩余名额。本机收藏、参与标记和日历提醒都不会代为领取。
 
-现有 11 条人工整理的活动 / 官方入口：首批 10 条于 2026-11-09 核对，ZeroGPU 条目于 2026-11-15 核对。8 条核对公开规则，3 条只确认官方入口；**核对不保证个人资格或实时名额**。不虚构全网实时采集、领取人数和券库存。
+## 本地运行
 
-`data/catalog.json` 是活动权威数据，`data/sources.json` 是信源目录。已结束按官方截止时间判断；7 天未复核自动显示“待复核”。规则核对时间只可在人工复核后更新。`public/data/` 提供静态副本，修改活动后需同步副本并重新部署。
+使用 Node.js 22.13+ 和 npm。前端使用 React、TypeScript、Vinext / Vite，部署目标为 Cloudflare Worker。
 
-## 本地开发
-
-需要 Node.js 22.13+。
-
-```bash
+```sh
+git clone https://github.com/clickyotter/shengyangmao.git
+cd shengyangmao
 npm ci
-npm run dev
 node scripts/validate-data.mjs
-npx tsc --noEmit
-npm run build
+npm run dev
 ```
 
-技术栈：React 19、TypeScript、Vinext / Vite、Cloudflare Worker。保留 Sites 构建集成；部署配置在 `.openai/hosting.json`。该文件包含站点 ID，不含凭证。复用本项目创建新站时请移除旧 `project_id`，用新站返回 ID 替换。不要提交 `.env`、部署凭证、私有日志或个人信息。
+访问终端显示的地址。构建前运行 `npx tsc --noEmit` 与 `npm run build`。复用 Sites 配置时，将 `.openai/hosting.json` 中的项目标识换成自己的。GitHub 推送不会自动重新发布该实例。
 
-## 信源策略
+## 维护目录
 
-| 级别 | 来源 | 使用方式 |
-| --- | --- | --- |
-| P0 | 银行、商家、AI 厂商、游戏商店官方页面 | 规则核验依据 |
-| P1 | 什么值得买、V2EX、LINUX DO | 发现线索，回溯官方后发布 |
-| P2 | 用户 GitHub 投稿 | 人工审核，不自动发布 |
+| 文件 | 更新规则 |
+| --- | --- |
+| [data/catalog.json](data/catalog.json) | 活动的权威数据。核对日期只能由人工复核更新。 |
+| [data/sources.json](data/sources.json) | 记录官方信源与社区线索。社区消息要回溯到官方依据。 |
+| [public/data](public/data/) | 与数据目录同步的静态副本。更新后重新部署。 |
+| [巡检工作流](.github/workflows/source-check.yml) | 计划在北京时间每天 10 点、相关文件更新或手动触发时检查公开页面。 |
 
-不采集登录后私有内容，不绕过反爬 / CAPTCHA / 访问控制；未开放 API 的 App 活动人工核验。不收录赌博、拉人头、违规套现和虚假免费。
+巡检记录响应状态、时间与 SHA-256。HTTP 成功仅说明当次可达，页面摘要变化也可能来自动态内容。`/api/source-health` 展示巡检记录，`/api/catalog` 提供结构化目录。巡检不会延长有效期或更新人工核验时间。
 
-## 自动公开页巡检
+## 提交线索
 
-`.github/workflows/source-check.yml` 在北京时间每天 10:00、相关规则文件推送及手动触发时，低频检查已收录原文的可访问性，存储状态、时间与 SHA-256，不保存完整第三方网页。外链跳转仅允许已批准的 HTTPS 官方域名，最多 3 次，响应体上限 2 MB。
+请提供官方原文、核对日期、参与地区、费用和限制。不要上传手机号、卡号、证件、私人额度或 API Key。请勿提交需要规避访问控制、拉人头或违规套现的活动。
 
-HTTP 成功不等于活动有效；哈希变化也可能是动态内容。工作流**不会自动把活动标为已核验或刷新人工核验时间**。网站最多缓存巡检结果 5 分钟，无记录或失败时明确显示暂无记录。GitHub 定时执行可能延迟；工作流尚未运行时不可宣称自动巡检已上线。
-
-公开仓库已发布，`data/catalog.json` 的 `repositoryReady` 为 `true`，已开放代码、投稿及失效反馈入口。
-
-首次源码推送会触发巡检；在 Actions 中确认实际结果，失败时不会伪造成功记录。后续数据更新需要人工评审与 Sites 再发布；当前不具备从 GitHub 推送自动部署 Sites 的功能。
-
-## 贡献
-
-通过 Issues 投稿或报告规则变化，附官方原文和核对时间。本站分享按钮只准备草稿，需要用户在 GitHub 最终提交。请勿上传手机号、卡号、身份证、API Key 或个人额度截图。
-
-代码遵循 MIT。第三方品牌与活动归各权利人所有，引用内容仅作简要信息整理；具体活动以官方原文为准。包含的第三方基础模板授权见 `vendor/` 和 `scripts/vite/sites-vite-plugin.LICENSE`。
+代码遵循 [MIT](LICENSE)。第三方商标、活动与模板保留各自权利，详见 [vendor](vendor/) 和 [构建插件许可](scripts/vite/sites-vite-plugin.LICENSE)。
