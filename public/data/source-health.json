@@ -1,21 +1,21 @@
 {
-  "checkedAt": "2026-12-31T08:49:06.186Z",
+  "checkedAt": "2027-01-01T09:02:01.108Z",
   "notice": "HTTP成功不代表优惠有效。哈希变化可能来自页面动态内容，需人工复核，不自动刷新核验时间。",
   "results": [
     {
       "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202608/t20260831_458059.html",
       "ok": true,
       "status": 200,
-      "elapsedMs": 1523,
+      "elapsedMs": 1499,
       "sha256": "b126aab6a23a47de311dec9a96382f22fbcc3885da673c04da7ec318143b831d",
-      "changed": true,
+      "changed": false,
       "meaning": "reachability_only"
     },
     {
       "url": "https://m.unionpayintl.com/cardholderServ/serviceCenter/wap/merchant/12402428110279?type=1",
       "ok": true,
       "status": 200,
-      "elapsedMs": 830,
+      "elapsedMs": 983,
       "sha256": "434ed20f5211e18e73afad10b1f2360f72d449c7d9fe221ee297e4aacbb5a9d6",
       "changed": false,
       "meaning": "reachability_only"
@@ -24,8 +24,8 @@
       "url": "https://www.mcdonalds.com.cn/coupon/",
       "ok": true,
       "status": 200,
-      "elapsedMs": 1126,
-      "sha256": "ca3e5ef00c3685424958edd16b4ce3f9e9ce0e519d2ebadf93ceae55d1a19930",
+      "elapsedMs": 1299,
+      "sha256": "e13ec1a35ca1d3bf269ac75506e8c611e17be8b6bfec519a110cf09ec2ff3e65",
       "changed": true,
       "meaning": "reachability_only"
     },
@@ -33,7 +33,7 @@
       "url": "https://aistudio.google.com/docs/pricing",
       "ok": true,
       "status": 200,
-      "elapsedMs": 776,
+      "elapsedMs": 161,
       "sha256": "d32484b7d377da65b9e0af5b4d0bdd81650368e39b040d4b42a3503df6567465",
       "changed": false,
       "meaning": "reachability_only"
@@ -42,17 +42,17 @@
       "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
       "ok": true,
       "status": 200,
-      "elapsedMs": 45,
+      "elapsedMs": 61,
       "sha256": "7ae554d6f03c7863151fc7f58f141a5287513145b36ea8f1706da5f309a95c85",
-      "changed": true,
+      "changed": false,
       "meaning": "reachability_only"
     },
     {
       "url": "https://huggingface.co/docs/hub/spaces-overview",
       "ok": true,
       "status": 200,
-      "elapsedMs": 76,
-      "sha256": "3a6af13887fffe768a5ee7e2ce500fe92630ea6970cfccecf1a30617923c94e8",
+      "elapsedMs": 136,
+      "sha256": "e078e6ea16340931f1f0c91875ec3aaa473e6a1035b8990fdc7551fedd904ef7",
       "changed": true,
       "meaning": "reachability_only"
     },
@@ -60,8 +60,8 @@
       "url": "https://huggingface.co/docs/hub/spaces-zerogpu",
       "ok": true,
       "status": 200,
-      "elapsedMs": 106,
-      "sha256": "03a48b12b8ff12696e23d2f7b50a0e2f128c39c3d06472c20499b261522a7d8b",
+      "elapsedMs": 79,
+      "sha256": "dd03fd4240f689e77c291f76829049b3493b4c27d827320ce4efca260def5cad",
       "changed": true,
       "meaning": "reachability_only"
     },
@@ -69,8 +69,8 @@
       "url": "https://store.epicgames.com/free-games",
       "ok": false,
       "status": 403,
-      "elapsedMs": 58,
-      "sha256": "497bde8b8a9d86dc0ce64be22c3e8a3fda758404e65f4040fc769a7053d27d8b",
+      "elapsedMs": 184,
+      "sha256": "93a51738b6f1d4d03bfb3afcb0dd03a384604d9b84fdec6c3364ec95c1092cc6",
       "changed": true,
       "meaning": "reachability_only"
     },
@@ -78,8 +78,8 @@
       "url": "https://education.github.com/pack",
       "ok": true,
       "status": 200,
-      "elapsedMs": 2036,
-      "sha256": "34c83bc9afb645675d38d294e508c57fa3a5315c6679c71f8e1c4233bcce0802",
+      "elapsedMs": 1969,
+      "sha256": "77213dcbf5250638f9b710d954494d69f9aed5ac031ae7d14940d00106b42f7b",
       "changed": true,
       "meaning": "reachability_only"
     },
@@ -87,7 +87,7 @@
       "url": "https://supabase.com/pricing",
       "ok": true,
       "status": 200,
-      "elapsedMs": 158,
+      "elapsedMs": 106,
       "sha256": "5dfda23a0494cd0046aa0ec3cceeaf9906a2286676d8ead1629b05518c6bdbb9",
       "changed": false,
       "meaning": "reachability_only"
@@ -96,8 +96,8 @@
       "url": "https://pro.m.jd.com/mall/active/VAjs3vpayA513UwxL5XC4eGBXqY/index.html",
       "ok": true,
       "status": 200,
-      "elapsedMs": 1033,
-      "sha256": "c993e7f2b33b1ef945fcc5da559e55e47675d1226ad0884a62304aade4face9a",
+      "elapsedMs": 1876,
+      "sha256": "659eab822c52d5bd29268bac3869b6f290d8d14d984394fc1fc3dbe022a66a64",
       "changed": true,
       "meaning": "reachability_only"
     }
